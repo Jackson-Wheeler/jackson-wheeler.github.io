@@ -39,7 +39,7 @@ export const inspirationItems: InspirationItem[] = [
   {
     id: 'layer',
     title: 'A sweater, sweatshirt, or jacket',
-    note: 'For work or just in general.',
+    note: 'For work or just in general. Could be nice to have a layer that is simple but keeps him warm due to the material, for example',
     size: 'Size: a tall large (extra length in arms and waist) or an extra large, depending on the brand and fit.',
     category: 'style',
     art: 'knit',
